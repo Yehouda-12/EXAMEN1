@@ -39,13 +39,13 @@ def play_round(p1:dict,p2:dict):
     if compare == 'p1':
         p1['won_pile'].append(top_card_p1)
         p1['won_pile'].append(top_card_p2)
-        print('Player 1 won!')
+        print('Player 1 TAKE!')
 
 
     elif compare == 'p2':
         p2['won_pile'].append(top_card_p1)
         p2['won_pile'].append(top_card_p2)
-        print('Player 2 won!')
+        print('Player 2 TAKE!')
 
 
 
